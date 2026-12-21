@@ -1,6 +1,6 @@
 # Browser Extension
 
-EdgeArmor는 Manifest V3 기반 브라우저 확장 프로그램이다. 기본 `browser` 모드에서는 팝업에서 선택한 이미지를 브라우저 내부의 얼굴 검출 ONNX 모델과 분류 ONNX 모델로 분석한다. 웹페이지 이미지를 자동으로 수집하거나 방어 노이즈를 주입하는 기능은 아직 구현하지 않았다.
+EdgeArmor는 Manifest V3 기반 브라우저 확장 프로그램이다. 기본 `browser` 모드에서는 선택한 이미지를 브라우저 내부의 얼굴 검출 ONNX 모델과 분류 ONNX 모델로 분석한다. 이미지 보호는 별도의 로컬 FaceShield 서버와 연결하며, [방어 설치 안내](image_defense.md)를 따른다. 웹페이지 이미지 자동 수집은 아직 구현하지 않았다.
 
 ## 기본 실행 경로
 
