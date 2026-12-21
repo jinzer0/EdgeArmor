@@ -35,6 +35,7 @@ src/__pycache__/
 .pytest_cache/
 .mypy_cache/
 .venv/
+.venv-defense/
 venv/
 
 # Java/Kotlin/Gradle
@@ -42,6 +43,7 @@ venv/
 *.class
 target/
 /ckpt_best.pth
+/artifacts/defense/
 /dataset/weight/
 /artifacts/onnx/face_detector.onnx
 /artifacts/onnx/forensics_adapter_full.onnx
