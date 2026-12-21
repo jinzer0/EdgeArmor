@@ -1,6 +1,6 @@
 # Original model versions; use a dedicated Python 3.10 environment.
 -r requirements-api.txt
-torch==2.4.1
+torch==2.13.0
 torchvision==0.19.1
 transformers==4.46.3
 diffusers==0.38.0
