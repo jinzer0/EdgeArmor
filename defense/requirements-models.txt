@@ -1,0 +1,14 @@
+# Original model versions; use a dedicated Python 3.10 environment.
+-r requirements-api.txt
+torch==2.4.1
+torchvision==0.19.1
+transformers==4.46.3
+diffusers==0.31.0
+accelerate==1.0.1
+safetensors==0.4.5
+omegaconf==2.3.0
+numpy==1.24.4
+opencv-python-headless==4.10.0.84
+torch-mtcnn==0.0.7
+einops==0.8.0
+tqdm==4.67.0
