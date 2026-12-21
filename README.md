@@ -107,10 +107,6 @@ EdgeArmor/
 - 모델과 실행 환경에 따라 WebGPU/WASM 세션 생성 실패나 메모리 부족이 발생할 수 있다. 실행 경로에 재시도 코드가 있어도 모든 환경의 성공을 보장하지 않는다.
 - 얼굴을 검출하지 못한 이미지는 분석 결과를 낼 수 없으며, 딥페이크 점수에는 오탐과 미탐이 있을 수 있다.
 
-## AI HACK CAMP 2026
-
-**Team: 다찾을건대**
-
 ## Model Sources and License
 
 - 얼굴 검출 가중치: [arnabdhar/YOLOv8-Face-Detection](https://huggingface.co/arnabdhar/YOLOv8-Face-Detection)의 `model.pt`를 Ultralytics로 ONNX 변환한다.
