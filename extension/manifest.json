@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "EdgeArmor",
-  "version": "0.1.0",
-  "description": "Two-stage deepfake image detection extension powered by ONNX Runtime Web.",
+  "version": "0.2.0",
+  "description": "Browser-based deepfake detection and optional local-server image protection.",
   "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
   "content_security_policy": {
     "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';"
