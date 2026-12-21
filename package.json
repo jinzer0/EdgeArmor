@@ -1,4 +1,8 @@
 {
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/defense_client.test.mjs tests/defense_panel.test.mjs"
+  },
   "dependencies": {
     "onnxruntime-web": "^1.24.3"
   }
